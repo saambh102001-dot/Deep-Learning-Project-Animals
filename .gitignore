@@ -1,0 +1,7 @@
+tfenv/
+venv/
+__pycache__/
+*.pyc
+datasets/
+.DS_Store
+Thumbs.db
